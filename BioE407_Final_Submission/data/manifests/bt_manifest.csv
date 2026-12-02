@@ -1,0 +1,11 @@
+system,bt_pdb,P,Q,skempi_pdb,skempi_to_bt_chain,notes
+Barnase-barstar,1brs,A,D,1BRS_A_D,A:A;D:D,same PDB entry
+BPTI-trypsin,2ptc,E,I,2FTL_E_I,E:E;I:I,SKEMPI uses 2FTL; mapped onto B&T structure 2PTC by sequence alignment
+BPTI-chymotrypsin,1cbw,F;G;H,I,1CBW_FGH_I,F:F;G:G;H:H;I:I,same PDB entry; second complex copy (A-D) deleted
+D1.3-E5.2,1dvf,A;B,C;D,1DVF_AB_CD,A:A;B:B;C:C;D:D,same PDB entry
+D1.3-HEL,1vfb,A;B,C,1VFB_AB_C,A:A;B:B;C:C,same PDB entry
+HEL-HyHEL-10,3hfm,H;L,Y,3HFM_HL_Y,H:H;L:L;Y:Y,same PDB entry
+hGH-hGHbp,3hhr,A,B,1A22_A_B,A:A;B:B,SKEMPI uses 1A22; mapped onto B&T 3HHR site 1 (A hormone / B receptor); receptor C deleted
+Protein A-IgG1 Fc,1fc2,C,D,1FC2_C_D,C:C;D:D,same PDB entry
+RNase inhibitor-RNase A,1dfj,I,E,1Z7X_W_X,W:I;X:E,SKEMPI uses 1Z7X (human RI); B&T 1DFJ is porcine RI - cross-species mapping by alignment with identical wild-type residue required
+Tissue factor-FVIIa,1dan,H;L,T;U,1DAN_HL_UT,H:H;L:L;T:T;U:U,same PDB entry

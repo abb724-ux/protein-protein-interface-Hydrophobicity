@@ -1,0 +1,7 @@
+freesasa==2.2.1
+gemmi==0.7.5
+biopython==1.85
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+matplotlib==3.9.4

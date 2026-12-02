@@ -1,0 +1,60 @@
+example_id,jt_code,pdb_used,jt_class,assembly,P,Q,model,notes
+1cdt,1cdt,1cdt,homodimer,,A,B,0,
+1fc1,1fc1,1fc1,homodimer,,A,B,0,
+1il8,1il8,1il8,homodimer,,A,B,0,NMR; first model used
+1msb,1msb,1msb,homodimer,,A,B,0,
+1phh,1phh,1phh,homodimer,1,A,A-2,0,dimer generated from biological assembly 1
+1pp2,1pp2,1pp2,homodimer,,R,L,0,
+1pyp,1pyp,1pyp,homodimer,,A,B,0,
+1sdh,1sdh,3sdh,homodimer,,A,B,0,1SDH obsolete; superseded by 3SDH (1.4 A vs J&T 2.4 A)
+1utg,1utg,1utg,homodimer,1,A,A-2,0,dimer generated from biological assembly 1
+1vsg,1vsg,1vsg,homodimer,,A,B,0,
+1ypi,1ypi,1ypi,homodimer,,A,B,0,
+2ccy,2ccy,2ccy,homodimer,,A,B,0,
+2cts,2cts,2cts,homodimer,1,A,A-2,0,dimer generated from biological assembly 1
+2gn5,2gn5,2gn5,homodimer,1,A,A-2,0,dimer generated from biological assembly 1
+2or1,2or1,2or1,homodimer,,L,R,0,DNA chains A/B removed; protein chains L/R analysed
+2rhe,2rhe,2rhe,homodimer,1,A,A-2,0,dimer generated from biological assembly 1
+2rus,2rus,2rus,homodimer,,A,B,0,
+2rve,2rve,2rve,homodimer,,A,B,0,DNA chains C-F removed
+2sod,2sod,2sod,homodimer,,O,Y,0,ASU holds two dimers (O/Y and B/G); O/Y used
+2ssi,2ssi,3ssi,homodimer,1,A,A-2,0,2SSI obsolete; superseded by 3SSI; dimer from assembly 1
+2ts1,2ts1,2ts1,homodimer,1,A,A-2,0,dimer generated from biological assembly 1
+2tsc,2tsc,2tsc,homodimer,,A,B,0,
+2wrp,2wrp,2oz9,homodimer,1,R,R-2,0,2WRP obsolete; superseded by 2OZ9; dimer from assembly 1
+3aat,3aat,3aat,homodimer,1,A,A-2,0,dimer generated from biological assembly 1
+3enl,3enl,3enl,homodimer,1,A,A-2,0,dimer generated from biological assembly 1
+3gap,3gap,1g6n,homodimer,,A,B,0,3GAP obsolete; superseded by 1G6N (2.1 A vs J&T 2.5 A)
+3grs,3grs,3grs,homodimer,1,A,A-2,0,dimer generated from biological assembly 1
+3icd,3icd,3icd,homodimer,1,A,A-2,0,"OCR '3ied' in J&T PDF; dimer from assembly 1"
+3sdp,3sdp,3sdp,homodimer,,A,B,0,
+4mdh,4mdh,4mdh,homodimer,,A,B,0,
+5adh,5adh,5adh,homodimer,1,A,A-2,0,dimer generated from biological assembly 1
+5hvp,5hvp,5hvp,homodimer,,A,B,0,peptide inhibitor chain C removed
+1acb,1acb,1acb,enzyme_inhibitor,,E,I,0,"OCR 'lach' in J&T PDF; 1ACB is chymotrypsin-eglin c"
+1cho,1cho,1cho,enzyme_inhibitor,,E;F;G,I,0,chymotrypsin = chains E+F+G
+1cse,1cse,1cse,enzyme_inhibitor,,E,I,0,
+1mct,1mct,1mct,enzyme_inhibitor,,A,I,0,
+1mee,1mee,1mee,enzyme_inhibitor,,A,I,0,"OCR 'lmcc' in J&T PDF; 1MEE is mesentericopeptidase-eglin c"
+1stf,1stf,1stf,enzyme_inhibitor,,E,I,0,
+1tab,1tab,1tab,enzyme_inhibitor,,E,I,0,
+1tgs,1tgs,1tgs,enzyme_inhibitor,,Z,I,0,
+2ptc,2ptc,2ptc,enzyme_inhibitor,,E,I,0,
+2sic,2sic,2sic,enzyme_inhibitor,,E,I,0,
+1fdl,1fdl,1fdl,antibody_protein,,L;H,Y,0,
+1jel,1jel,2jel,antibody_protein,,L;H,P,0,1JEL obsolete; superseded by 2JEL (2.5 A vs J&T 2.8 A)
+1jhl,1jhl,1jhl,antibody_protein,,L;H,A,0,
+1nca,1nca,1nca,antibody_protein,,L;H,N,0,single neuraminidase subunit N
+2hfl,2hfl,1yqv,antibody_protein,,L;H,Y,0,2HFL obsolete -> 3HFL (obsolete) -> 1YQV (new 1.7 A structure)
+3hfm,3hfm,3hfm,antibody_protein,,L;H,Y,0,
+1atn,1atn,1atn,other_nonobligate,,A,D,0,actin A / DNase I D
+1gla,1gln,1gla,other_nonobligate,,G,F,0,"OCR 'Igln' in J&T PDF; 1GLN is now glutamyl-tRNA synthetase; 1GLA = glycerol kinase-IIIGlc (2.6 A, matches J&T)"
+1lpa,1lpa,1lpa,other_nonobligate,,B,A,0,lipase B / colipase A
+2btf,2btf,2btf,other_nonobligate,,A,P,0,actin A / profilin P
+2pcb,2pch,2pcb,other_nonobligate,,A,B,0,"OCR '2pch' in J&T PDF; 2PCH is now an unrelated protein; 2PCB = CcP-horse cyt c (2.8 A, matches J&T); CcP copy A contacts cyt c B"
+3hhr_s1,3hhr,3hhr,other_nonobligate,,A,B,0,hormone A + receptor B (site 1 - assignment checked by buried area); receptor C deleted
+3hhr_s2,3hhr,3hhr,other_nonobligate,,A,C,0,hormone A + receptor C (site 2); receptor B deleted
+1hrp,1hrp,1hrp,other_permanent,,A,B,0,hCG alpha A / beta B
+1lya,1lya,1lya,other_permanent,,A,B,0,cathepsin D light A / heavy B (first copy)
+3hvt,3hvt,3hvt,other_permanent,,A,B,0,RT p66 A / p51 B
+6rlx,6rlx,6rlx,other_permanent,,A,B,0,relaxin A / B chains (first copy)
